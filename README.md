@@ -5,7 +5,8 @@ IS755 Advanced AI (UMBC) final project. We predict 12 knee findings from MRI stu
 competition, and compare an image-only model with a late fusion of image and radiology-report text predictions.
 
 **Live demo:** https://knee-mri-fusion-demo.streamlit.app/  
-Demo source: https://github.com/supakitboon/knee-mri-fusion-demo
+Demo source: https://github.com/supakitboon/knee-mri-fusion-demo 
+<img width="924" height="674" alt="image" src="https://github.com/user-attachments/assets/4811d537-e4ef-413d-930c-e5462f675122" />
 
 ## Findings predicted
 ACL, MCL, Medial Meniscus, Lateral Meniscus, Medial OA, Lateral OA, PF OA, Effusion, Synovitis, Baker's cyst, Contusion, Fracture.
